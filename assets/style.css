@@ -54,7 +54,7 @@ a:hover { text-decoration: underline; }
 .brand:hover { text-decoration: none; }
 .brand img { width: 32px; height: 32px; }
 .nav { display: flex; align-items: center; gap: 6px; font-size: 15px; }
-.nav a { color: var(--text-2); padding: 8px 12px; border-radius: 999px; transition: color .15s, background .15s; }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-2); padding: 0 14px; border-radius: 999px; transition: color .15s, background .15s; }
 .nav a[aria-current="page"], .nav a:hover { background: var(--card); }
 .theme-toggle {
   display: grid; place-items: center; width: 44px; height: 44px; margin-left: 4px; border-radius: 50%;
@@ -71,7 +71,7 @@ a:hover { text-decoration: underline; }
 
 .hero { position: relative; text-align: center; padding: 72px 0 48px; isolation: isolate; }
 .hero::before {
-  content: ""; position: absolute; inset: 0 -20% 10%; z-index: -1;
+  content: ""; position: absolute; inset: 0 0 10%; z-index: -1;
   background: radial-gradient(50% 60% at 50% 30%, var(--glow), transparent 70%);
 }
 .hero .eyebrow { margin: 0 auto 14px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
@@ -173,7 +173,7 @@ details p { margin: 8px 0 0; color: var(--text-2); }
 
 @media (max-width: 560px) {
   .nav { gap: 2px; font-size: 14px; }
-  .nav a { padding: 8px 10px; }
+  .nav a { padding: 0 10px; }
   .brand span { display: none; }
   .card { padding: 22px; }
 }
