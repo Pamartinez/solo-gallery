@@ -3,7 +3,7 @@
   if (!dialog) return;
 
   function open(card) {
-    document.getElementById("fd-ico").textContent = card.querySelector(".ico").textContent;
+    document.getElementById("fd-ico").innerHTML = card.querySelector(".ico").innerHTML;
     document.getElementById("fd-title").textContent = card.querySelector("h3").textContent;
     document.getElementById("fd-list").innerHTML = card.querySelector(".more").innerHTML;
     dialog.showModal();

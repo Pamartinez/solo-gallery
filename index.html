@@ -7,13 +7,15 @@
   <meta name="description" content="Solo Photos and Solo Videos: private, offline Android galleries that show just one kind of media.">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/theme.js"></script>
   <script src="assets/site.js" defer></script>
   <script src="assets/features.js" defer></script>
 </head>
 <body data-root="">
   <main class="wrap">
     <section class="hero">
-      <h1>One gallery.<br>One kind of media.</h1>
+      <p class="eyebrow">Android apps by Pablo Martinez</p>
+      <h1>One gallery.<br><span class="grad">One kind of media.</span></h1>
       <p>Solo Photos shows only your pictures. Solo Videos shows only your videos. Both are fast, private, and work completely offline.</p>
       <div class="chips">
         <span class="chip">No ads</span>
@@ -31,7 +33,7 @@
         </div>
         <img class="mock" src="assets/mock-photos.svg" alt="Illustration of the Solo Photos album grid">
         <div class="app-links">
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pamartinez.solo.photos" target="_blank" rel="noopener">Get it on Google Play</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pamartinez.solo.photos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 2.8v18.4a.8.8 0 0 0 1.2.7L21 12.7a.8.8 0 0 0 0-1.4L5.2 2.1a.8.8 0 0 0-1.2.7z"/></svg>Get it on Google Play</a>
           <a href="photos/privacy.html">Privacy policy</a>
         </div>
       </article>
@@ -43,7 +45,7 @@
         </div>
         <img class="mock" src="assets/mock-videos.svg" alt="Illustration of the Solo Videos grid">
         <div class="app-links">
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pamartinez.solo.videos" target="_blank" rel="noopener">Get it on Google Play</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pamartinez.solo.videos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 2.8v18.4a.8.8 0 0 0 1.2.7L21 12.7a.8.8 0 0 0 0-1.4L5.2 2.1a.8.8 0 0 0-1.2.7z"/></svg>Get it on Google Play</a>
           <a href="videos/privacy.html">Privacy policy</a>
         </div>
       </article>
@@ -52,7 +54,7 @@
     <h2 class="section-title">Everything stays on your phone</h2>
     <section class="features">
       <div class="card feature" role="button" tabindex="0">
-        <span class="ico">🗂️</span><h3>Albums and groups</h3><p>Browse folders in a grid or list, and gather albums into nested groups.</p><span class="learn">Learn more &rarr;</span>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><h3>Albums and groups</h3><p>Browse folders in a grid or list, and gather albums into nested groups.</p><span class="learn">Learn more &rarr;</span>
         <ul class="more" hidden>
           <li>Every folder of photos or videos on your phone shows up as an album.</li>
           <li>Tap <b>+</b> to create a group, then add albums to it. Groups can hold other groups too.</li>
@@ -61,7 +63,7 @@
         </ul>
       </div>
       <div class="card feature" role="button" tabindex="0">
-        <span class="ico">↕️</span><h3>Your order</h3><p>Sort each view on its own, or drag items into exactly the order you want.</p><span class="learn">Learn more &rarr;</span>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-4 4-4-4M17 20V4M3 8l4-4 4 4M7 4v16"/></svg></span><h3>Your order</h3><p>Sort each view on its own, or drag items into exactly the order you want.</p><span class="learn">Learn more &rarr;</span>
         <ul class="more" hidden>
           <li>Sort by name, date or size, or pick <b>Custom</b> and long-press to drag items into place.</li>
           <li>Each album and group can remember its own sort order and grid size.</li>
@@ -70,7 +72,7 @@
         </ul>
       </div>
       <div class="card feature" role="button" tabindex="0">
-        <span class="ico">📁</span><h3>Real file tools</h3><p>Copy, move, rename and delete, with clear choices when names clash.</p><span class="learn">Learn more &rarr;</span>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9l-.8-1.2A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2z"/><path d="M12 10v6M9 13h6"/></svg></span><h3>Real file tools</h3><p>Copy, move, rename and delete, with clear choices when names clash.</p><span class="learn">Learn more &rarr;</span>
         <ul class="more" hidden>
           <li>Select one item or many, then copy or move them to any album, or straight into a new one.</li>
           <li>A progress window shows how far along it is, and you can cancel.</li>
@@ -79,7 +81,7 @@
         </ul>
       </div>
       <div class="card feature" role="button" tabindex="0">
-        <span class="ico">🙈</span><h3>Hide folders</h3><p>Keep screenshots, downloads and other clutter out of sight.</p><span class="learn">Learn more &rarr;</span>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.9 4.2A9.1 9.1 0 0 1 12 4c7 0 10 8 10 8a13.2 13.2 0 0 1-1.7 2.7M6.6 6.6A13.5 13.5 0 0 0 2 12s3 8 10 8a9.7 9.7 0 0 0 5.4-1.6M2 2l20 20M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span><h3>Hide folders</h3><p>Keep screenshots, downloads and other clutter out of sight.</p><span class="learn">Learn more &rarr;</span>
         <ul class="more" hidden>
           <li>Open the <b>⋮</b> menu and choose <b>Hide album(s)</b>.</li>
           <li>Switch off any folder you don't want to see in the gallery.</li>
@@ -87,7 +89,7 @@
         </ul>
       </div>
       <div class="card feature" role="button" tabindex="0">
-        <span class="ico">🔌</span><h3>USB drives</h3><p>Open photos and videos stored on a connected USB drive.</p><span class="learn">Learn more &rarr;</span>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7" r="1"/><circle cx="4" cy="20" r="1"/><path d="M4.7 19.3 19 5M21 3l-3 1 2 2zM9.3 7.7 5 12l2 2M16 9.5 19.5 13M13 14l1.5 1.5"/></svg></span><h3>USB drives</h3><p>Open photos and videos stored on a connected USB drive.</p><span class="learn">Learn more &rarr;</span>
         <ul class="more" hidden>
           <li>Plug in a USB drive and pick it once in Android's file picker.</li>
           <li>The app only gets access to the drive you choose.</li>
@@ -95,7 +97,7 @@
         </ul>
       </div>
       <div class="card feature" role="button" tabindex="0">
-        <span class="ico">💾</span><h3>Backup and restore</h3><p>Save your settings, groups and custom order to a file on your device.</p><span class="learn">Learn more &rarr;</span>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7M7 3v4a1 1 0 0 0 1 1h7"/></svg></span><h3>Backup and restore</h3><p>Save your settings, groups and custom order to a file on your device.</p><span class="learn">Learn more &rarr;</span>
         <ul class="more" hidden>
           <li>A backup saves your settings, groups, hidden folders and custom order. Your photos and videos are not included.</li>
           <li>Turn on <b>Auto backup</b> to keep it up to date as you make changes.</li>
@@ -106,7 +108,7 @@
 
     <dialog class="feature-dialog" aria-labelledby="fd-title">
       <form method="dialog"><button class="fd-close" aria-label="Close">&times;</button></form>
-      <span class="ico" id="fd-ico"></span>
+      <span class="ico" id="fd-ico" aria-hidden="true"></span>
       <h3 id="fd-title"></h3>
       <ul id="fd-list"></ul>
     </dialog>
